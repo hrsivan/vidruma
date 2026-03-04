@@ -1,0 +1,121 @@
+\documentclass[11pt]{article}
+
+% Change "review" to "final" to generate the final (sometimes called camera-ready) version.
+% Change to "preprint" to generate a non-anonymous version with page numbers.
+\usepackage[review]{acl}
+\usepackage{tabularx}
+\usepackage{enumitem}
+\usepackage{float}
+
+% Standard package includes
+\usepackage{times}
+\usepackage{latexsym}
+
+\usepackage{microtype}
+
+\usepackage{graphicx}
+
+% If the title and author information does not fit in the area allocated, uncomment the following
+%
+%\setlength\titlebox{<dim>}
+%
+% and set <dim> to something 5cm or larger.
+
+\title{Project Proposal\\S26CL3.101: Computational Linguistics 1\\Vidruma: A Regex-Based Meter Identifier and Analyser}
+
+
+\author{Sai Sreemayee Sistla \and Vinayak Sharma \\
+  \texttt{saisreemayee.sistla@research.iiit.ac.in} \\
+  \texttt{vinayak.sharma@research.iiit.ac.in} \\}
+
+\begin{document}
+\maketitle
+\begin{abstract}
+	Chandas is the Sanskrit analog of prosody – the branch of poetics analysing the rhythmic structure of verses. Metrical poetry has occupied a significant position in Indic literature throughout history. Early works of prosody include the Chandaḥ-śāstra of Piṅgala and Vṛtta-Ratnākara of Kedāra-Bhaṭṭa. The tradition of metre-bound poetry is well-established in regional languages in India, including but not limited to Telugu, Kannada, Tamil, Marathi and Hindi. 
+	
+	The project at hand aims at identifying and analysing metres in Sanskrit and conducting a preliminary study of metres in Telugu and Hindi. A regex-based identifier is developed for identification of standard metres. A statistical study is done to estimate the moraic weight of a class of Sanskrit verses, and to find aberrations from canonical rules. The findings will be presented in a report.
+	
+\end{abstract}
+
+\section{Proposal}
+	The project aims to work upon syllabic (varṇavṛtta) and quantitative (mātrāvṛtta) metre identification for Sanskrit and other Indian languages. Classical Indian poetry is governed by the constraints of syllable weights (light and heavy). A computational analysis and statistical study of metrical patterns in a text helps reveal its compositional layers and aesthetic inclinations.
+	
+	Existing tools were found to be either complicating the process too much or insufficient for our needs. Moreover, the construction of such a tool shall be a good test of regex and other rudimentary computational linguistics skills that we have been taught in the course.
+
+Our approach shall be to:
+	\begin{enumerate}
+		\item tokenize a given verse into syllables
+		\item assign weights to the syllables using regex according to vowel length and coda presence
+		\item grouping syllables into groups for quicker computation
+		\item matching the obtained pattern to metres based on constraints
+	\end{enumerate}
+
+	Vṛtta-ratnākara of Kedāra-bhaṭṭa shall be the primary reference for Sanskrit prosodic metres.
+
+\section{Dataset}
+	The following corpora are planned to be used for the analysis of moraic weight of \textit{anuṣṭup} verses and aberrations from the canonical pattern in \textit{śloka}s:
+	\begin{itemize}
+		\item Rāmāyaṇa of Vālmīki
+		\item Selected portions from classical Sanskrit poetry
+	\end{itemize}
+	
+	The following corpora are planned to be used for testing (and limited annotation) of the regex-based \textit{chanda}s identifier developed:
+	\begin{itemize}
+		\item Śataka-traya of Bhartṛhari
+		\item Raghuvaṃśa of Kālidāsa
+	\end{itemize}
+	
+	These and other corpora (for other Indian languages) will be sourced from GRETIL (Göttingen Register of Electronic Texts in Indian Languages)\footnote{\url{https://gretil.sub.uni-goettingen.de/gretil.html}}.
+
+\clearpage
+
+\section{Deliverables}
+	The following outcomes are expected of this project:
+	\begin{itemize}
+		\item Code:
+			\begin{enumerate}
+				\item A regex-based chandas identifier for Sanskrit verses
+				\item An anuṣṭup classifier
+				\item A statistical analysis of the typical moraic weight of anuṣṭup verses
+				\item Rudimentary quantitative chandas identification for Telugu and Hindi poetry
+			\end{enumerate}
+		\item Annotated Dataset:
+			\begin{enumerate}[start=5]
+				\item A corpus of verses, annotated for their metre
+			\end{enumerate}
+		\item Analysis
+			\begin{enumerate}[start=6]
+				\item An analysis of the Rāmāyaṇa for metres and statistical distribution of various types of anuṣṭups.
+			\end{enumerate}
+	\end{itemize}
+
+\section{Proposed Timeline}
+
+\begin{table}[H]
+  \centering
+  \begin{tabularx}{0.48\textwidth}{| c | X |}
+    \hline
+    \textbf{Week} & \textbf{Milestone} \\
+    \hline
+    Week 1 & Collection and pre-processing of dataset (normalization and tokenization), constructing a verse syllabifier \\
+    Week 2 & Verse parser and partial metre-pattern database building \\
+    Week 3 & Complete metre-pattern database building, incorporating metre-patterns for non-Sanskrit Indian poetry \\
+    Week 4 & Preliminary analysis of datasets \\
+    Week 5 & Complete statistical analysis of datasets \\
+    Week 6 & Final report, presentation preparation \\
+    \hline
+  \end{tabularx}
+  \caption{A tentative week-by-week timeline of the project.}
+  \label{tab:accents}
+\end{table}
+
+
+% Bibliography entries for the entire Anthology, followed by custom entries
+%\bibliography{anthology,custom}
+% Custom bibliography entries only
+\bibliography{custom}
+
+\appendix
+
+
+\end{document}
