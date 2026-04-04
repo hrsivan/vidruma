@@ -50,13 +50,10 @@ def syllabify(phones):
                 constclust = constclust + phones[i]
                 i = i + 1
 
-            if(len(constclust) > 1):
-                current = current + constclust[0:1]
-                syllables.append(current)
-                current = constclust[1:]
-            else:
-                syllables.append(current)
-                current = constclust
+            current = current + constclust[:-1]
+            syllables.append(current)
+
+            current = constclust[-1:]
         
         elif char in consonant:
             current = current + char
@@ -72,5 +69,3 @@ def syllabify(phones):
             syllables.append(current)
 
     return syllables
-
-print(syllabify(get_raw("vAgarTAviva saMpfktO vAgarTapratipattaye | jagataH pitarO vande pArvatIparameSvarO ||")))
