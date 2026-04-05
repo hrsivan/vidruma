@@ -70,7 +70,14 @@ def syllabify(phones):
 
     return syllables
 
+# PLEASE ADD THIS FUNCTION
 def get_weights(syllables):
     # syllables is a list of strings.
     # idea: to use regex, and generate a list of named tuples named something [(syllable, weight)] 
+    # use defined regexes in lines 11 to 13
     pass
+
+# TAKES WEIGHT FROM A TUPLE LIST AND RETURNS THE WEIGHTS STRUNG IN A STRING
+def get_weight_string(tuple_list):
+    weight_list = [w[1] for w in tuple_list]
+    return "".join(weight_list)
