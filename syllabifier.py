@@ -69,3 +69,8 @@ def syllabify(phones):
             syllables.append(current)
 
     return syllables
+
+def get_weights(syllables):
+    # syllables is a list of strings.
+    # idea: to use regex, and generate a list of named tuples named something [(syllable, weight)] 
+    pass
