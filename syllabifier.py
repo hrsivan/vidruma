@@ -1,16 +1,27 @@
 import re
 from typing import NamedTuple
 
-short_vowel = set("aiufx")
-long_vowel = set("AIUeEoOFX")
-vowel = short_vowel | long_vowel
-consonant = set("kKgGNcCjJYwWqQRtTdDnpPbBmyrlvSzshL")
-anusvara = "M"
-visarga = "H"
+SHORT_VOWELS = "aiufx"
+LONG_VOWELS = "AIUeEoOFX"
+CONSONANTS = "kKgGNcCjJYwWqQRtTdDnpPbBmyrlvSzshL"
+ANUSVARA = "M"
+VISARGA = "H"
 
-_anyvowel = r"[aAiIuUfFxXeEoO]"
-_anyconsonant = r"[kKgGNcCjJYwWqQRtTdDnpPbBmyrlvSzshL]"
-_anuvisa = r"[MH]"
+short_vowel = set(SHORT_VOWELS)
+long_vowel = set(LONG_VOWELS)
+vowel = short_vowel | long_vowel
+consonant = set(CONSONANTS)
+anusvara = ANUSVARA
+visarga = VISARGA
+
+_sv = f"[{SHORT_VOWELS}]"
+_lv = f"[{LONG_VOWELS}]"
+_v = f"[{SHORT_VOWELS}{LONG_VOWELS}]"
+_c = f"[{CONSONANTS}]"
+_mh = F"[{ANUSVARA}{VISARGA}]"
+
+laghu = rf"^{_c}*{_sv}$"
+guru = rf"^{_c}*({_lv}|{_v}({_c}|{_mh})+)$"
 
 class syllable(NamedTuple):
     name: str
@@ -70,14 +81,24 @@ def syllabify(phones):
 
     return syllables
 
-# PLEASE ADD THIS FUNCTION
+# GET LIST OF TUPLES (STR, WEIGHT)
 def get_weights(syllables):
-    # syllables is a list of strings.
-    # idea: to use regex, and generate a list of named tuples named something [(syllable, weight)] 
-    # use defined regexes in lines 11 to 13
-    pass
+    weights = []
+
+    for s in syllables:
+        if re.fullmatch(laghu, s):
+            weights.append(syllable(s, 'L'))
+        elif re.fullmatch(guru, s):
+            weights.append(syllable(s, 'G'))
+        else:
+            weights.append(syllable(s, 'X'))
+
+    return weights
 
 # TAKES WEIGHT FROM A TUPLE LIST AND RETURNS THE WEIGHTS STRUNG IN A STRING
 def get_weight_string(tuple_list):
     weight_list = [w[1] for w in tuple_list]
     return "".join(weight_list)
+
+def pipeline(input):
+    return get_weights(syllabify(get_raw(input)))
