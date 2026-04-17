@@ -1,7 +1,46 @@
-{
-    "name": "Anuṣtup",
-    "class / category / subtype etc information": "smth",
-    "length": 8,
-    "p13": "....LGG.",
-    "p24": "....LGL."
-}
+[
+    {
+        "name": "Anuṣtup - Pathyā",
+        "type": "ardhasamavṛtta",
+        "class / category / subtype etc information": "smth",
+        "length": 8,
+        "p1": "....LGG.",
+        "p2": "....LGL."
+    },
+
+    {
+        "name": "Anuṣtup - Vipulā (1)",
+        "type": "ardhasamavṛtta",
+        "class / category / subtype etc information": "smth",
+        "length": 8,
+        "p1": ".GLGLLL.",
+        "p2": "....LGL."
+    },
+
+    {
+        "name": "Anuṣtup - Vipulā (2)",
+        "type": "ardhasamavṛtta",
+        "class / category / subtype etc information": "smth",
+        "length": 8,
+        "p1": ".LGGLLL.",
+        "p2": "....LGL."
+    },
+
+    {
+        "name": "Anuṣtup - Vipulā (3)",
+        "type": "ardhasamavṛtta",
+        "class / category / subtype etc information": "smth",
+        "length": 8,
+        "p1": ".GLGGLL.",
+        "p2": "....LGL."
+    },
+
+    {
+        "name": "Anuṣtup - Vipulā (4)",
+        "type": "ardhasamavṛtta",
+        "class / category / subtype etc information": "smth",
+        "length": 8,
+        "p1": ".GLGGGG.",
+        "p2": "....LGL."
+    }
+]
