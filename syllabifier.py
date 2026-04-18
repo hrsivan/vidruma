@@ -105,5 +105,3 @@ def pipeline(input):
 
 def demo(input):
     return get_weights(syllabify(get_raw(input)))
-
-# get_weight_string(get_weights(syllabify
