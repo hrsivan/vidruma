@@ -9,8 +9,8 @@ VOWELS = {
 CONSONANTS = {
     'क':'k', 'ख':'K', 'ग':'g', 'घ':'G', 'ङ':'N', 
     'च':'c', 'छ':'C', 'ज':'j', 'झ':'J', 'ञ':'Y',
-    'ट':'w', 'ठ':'W', 'ड':'q', 'ढ':'Q', 'ण​':'R',
-    'त':'p', 'थ':'T', 'द':'d', 'ध':'D', 'न':'n',
+    'ट':'w', 'ठ':'W', 'ड':'q', 'ढ':'Q', 'ण':'R',
+    'त':'t', 'थ':'T', 'द':'d', 'ध':'D', 'न':'n',
     'प':'p', 'फ':'P', 'ब':'b', 'भ':'B', 'म':'m',
     'य':'y', 'र':'r', 'ल':'l', 'व':'v', 
     'श':'S', 'ष':'z', 'स':'s', 'ह':'h',
@@ -43,7 +43,7 @@ def devanagari_SLP1(text):
     for i in range(n):
         if chars[i] in CONSONANTS:
             if i + 1 < n:
-                if chars[i + 1] in CONSONANTS or chars[i + 1] in BINDU_S_AVAGRAHA or chars[i + 1] in PUNCT_NUMS:
+                if (chars[i + 1] in CONSONANTS) or (chars[i + 1] in BINDU_S_AVAGRAHA) or (chars[i + 1] in PUNCT_NUMS):
                     output += CONSONANTS[chars[i]] + 'a'
                 else:
                     output += CONSONANTS[chars[i]]
