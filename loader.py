@@ -1,7 +1,7 @@
 import json
 import re
 
-def _validate(entry):
+def _validate(entry):   # this will change depending on class!!!
     required = ["family", "name", "class", "length", "type", "p1", "p2"]
 
     for field in required:
@@ -44,11 +44,17 @@ def load_meter_dictionary(filepath):
 
         meter = dict(entry)
 
-        meter["re_p1"] = _to_regex(entry["p1"])
-        meter["re_p2"] = _to_regex(entry["p2"])
+        if meter["class"] == "akṣaravṛtta":
+            if meter["type"] == "ardhasama":
+                pstar = (meter["p1"] + meter["p2"]) * 2
+            else: # add other types, sama, viṣama etc
+                pass
+        # add mātravṛtta-s
 
-        meter["spec_p1"] = _specificity(entry["p1"])
-        meter["spec_p2"] = _specificity(entry["p2"])
+        # pstar = P^*. repstar = regex compiled pstar string
+        meter["pstar"] = pstar
+        meter["repstar"] = _to_regex(pstar)
+        meter["specpstar"] = _specificity(pstar)
 
         db.append(meter)
     
