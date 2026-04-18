@@ -1,5 +1,5 @@
 def main():
-    print("Hello from project!")
+    print("Hello from Vidruma!")
 
 
 if __name__ == "__main__":

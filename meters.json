@@ -1,44 +1,49 @@
 [
     {
-        "name": "Anuṣtup - Pathyā",
-        "type": "ardhasamavṛtta",
-        "class / category / subtype etc information": "smth",
+        "family": "Anuṣṭup",
+        "name": "Anuṣṭup-Pathyā",
+        "class": "vṛtta",
+        "type": "ardhasama",
         "length": 8,
         "p1": "....LGG.",
         "p2": "....LGL."
     },
 
     {
-        "name": "Anuṣtup - Vipulā (1)",
-        "type": "ardhasamavṛtta",
-        "class / category / subtype etc information": "smth",
+        "family": "Anuṣṭup",
+        "name": "Anuṣṭup-Vipulā-1",
+        "class": "vṛtta",
+        "type": "ardhasama",
         "length": 8,
         "p1": ".GLGLLL.",
         "p2": "....LGL."
     },
 
     {
-        "name": "Anuṣtup - Vipulā (2)",
-        "type": "ardhasamavṛtta",
-        "class / category / subtype etc information": "smth",
+        "family": "Anuṣṭup",
+        "name": "Anuṣṭup-Vipulā-2",
+        "class": "vṛtta",
+        "type": "ardhasama",
         "length": 8,
         "p1": ".LGGLLL.",
         "p2": "....LGL."
     },
 
     {
-        "name": "Anuṣtup - Vipulā (3)",
-        "type": "ardhasamavṛtta",
-        "class / category / subtype etc information": "smth",
+        "family": "Anuṣṭup",
+        "name": "Anuṣṭup-Vipulā-3",
+        "class": "vṛtta",
+        "type": "ardhasama",
         "length": 8,
         "p1": ".GLGGLL.",
         "p2": "....LGL."
     },
 
     {
-        "name": "Anuṣtup - Vipulā (4)",
-        "type": "ardhasamavṛtta",
-        "class / category / subtype etc information": "smth",
+        "family": "Anuṣṭup",
+        "name": "Anuṣṭup-Vipulā-4",
+        "class": "vṛtta",
+        "type": "ardhasama",
         "length": 8,
         "p1": ".GLGGGG.",
         "p2": "....LGL."
