@@ -1,7 +1,7 @@
 import json
 import re
 
-def _validate(entry):   # this will change depending on class!!!
+def _validate(entry):   # this will change depending on class!!
     required = ["family", "name", "class", "length", "type", "p1", "p2"]
 
     for field in required:
