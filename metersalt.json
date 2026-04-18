@@ -1,0 +1,49 @@
+[
+    {
+        "name": "śloka",
+        "class": "anuṣṭup",
+        "length": 8,
+        "p13": "....LGG.",
+        "p24": "....LGL."
+    },
+    {
+        "name": "vidyunmālā",
+        "type": "varṇa",
+        "length": 8,
+        "class": "sama",
+        "p": "GGGGGGGG",
+        "yati": [4]
+    },
+    {
+        "name": "māṇavakam",
+        "type": "varṇa",
+        "length": 8,
+        "class": "sama",
+        "p": "GLLGGLLG",
+        "yati": [4]
+    },
+    {
+        "name": "haṁsarutam",
+        "type": "varṇa",
+        "length": 8,
+        "class": "sama",
+        "p": "GGGLLLGG",
+        "yati": []
+    },
+    {
+        "name": "samānikā",
+        "type": "varṇa",
+        "length": 8,
+        "class": "sama",
+        "p": "GLGLGLGL",
+        "yati": []
+    },
+    {
+        "name": "pramāṇikā",
+        "type": "varṇa",
+        "length": 8,
+        "class": "sama",
+        "p": "LGLGLGLG",
+        "yati": []
+    }
+]
