@@ -46,15 +46,15 @@ def load_meter_dictionary(filepath):
 
         if meter["class"] == "akṣaravṛtta":
             if meter["type"] == "ardhasama":
-                pstar = (meter["p1"] + meter["p2"]) * 2
+                p_prime = (meter["p1"] + meter["p2"]) * 2
             else: # add other types, sama, viṣama etc
                 pass
         # add mātravṛtta-s
 
-        # pstar = P^*. repstar = regex compiled pstar string
-        meter["pstar"] = pstar
-        meter["repstar"] = _to_regex(pstar)
-        meter["specpstar"] = _specificity(pstar)
+        # p_prime = P'. repstar = regex compiled pstar string
+        meter["p_prime"] = p_prime
+        meter["rep_prime"] = _to_regex(p_prime)
+        meter["specp_prime"] = _specificity(p_prime)
 
         db.append(meter)
     
