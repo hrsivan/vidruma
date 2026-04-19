@@ -46,7 +46,7 @@ def _evaluate_entry(weight_string, entry):
             match_type = MATCH.EXACT
     
     elif len_diff != 0:
-        match_type =
+        match_type = MATCH.INDEL
 
         if abs(len_diff) == 1:
             operations = Indel.editops(weight_string, p_prime)
