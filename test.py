@@ -24,12 +24,6 @@ def full_slp1(input):
     pprint(syl.pipeline(input))
 
 
+# example calling:
 translit(input_dn)
-print("\n")
-syllable_and_weight_dn(input_dn)
-print("\n")
 syllable_and_weight_slp1(input_slp1)
-print("\n")
-full_slp1(input_slp1)
-print("\n")
-full_dn(input_dn)
