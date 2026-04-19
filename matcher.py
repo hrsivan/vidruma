@@ -1,39 +1,70 @@
-from rapidfuzz import distance
+from rapidfuzz.distance import Indel
+from enum import Enum
 
-def scorer(weight_string, p_prime, **kwargs):
-    # if unequal lengths, use indel score
-    if len(weight_string) != len(p_prime):
-        max_len = max(len(weight_string), len(p_prime))
-        indel_dist = distance.Indel.distance(weight_string, p_prime)
-        return ((1 - indel_dist / max_len) * 100, "unequal")
+MATCH = Enum('MATCH', [('EXACT', 0), ('POSITIONAL', 1), ('INDEL', 2)])
+
+def _compare_unequal(weight_string, p_prime):
+    max_len = max(len(weight_string), len(p_prime))
+    indel_dist = Indel.distance(weight_string, p_prime)
     
-    # if equal lenght, do a position by position match
+    return ((1 - indel_dist / max_len) * 100, len(p_prime) - len(weight_string))
+
+def _compare_equal(weight_string, p_prime):
     matches = 0
     for ws, pat in zip(weight_string, p_prime):
         if pat == '.' or pat == ws:
             matches += 1
     
-    return ((matches / len(p_prime)) * 100, "equal")
+    return ((matches / len(p_prime)) * 100, 0)
+
+def scorer(weight_string, p_prime, **kwargs):
+    # if unequal lengths, use indel score
+    if len(weight_string) != len(p_prime):
+        return _compare_unequal(weight_string, p_prime)
+    
+    return _compare_equal(weight_string, p_prime)
+    
 
 def _evaluate_entry(weight_string, entry):
     p_prime = entry["p_prime"]
 
-    score, branch = scorer(weight_string, p_prime)
+    score, len_diff = scorer(weight_string, p_prime)
 
-    if branch == "unequal":
-        match_type = "indel"
-        mismatches = None
-    elif score == 100.00:
-        match_type = "exact"
+    mismatches = None
+    correction = None
+
+    if len_diff == 0:
         mismatches = []
-    else:
-        match_type = "positional"
-        mismatches = []
-        for i, (ws, pat) in enumerate(zip(weight_string, p_prime)):
-            if pat != '.' and pat != ws:
-                mismatches.append((i, pat, ws))
 
-    pada_len = entry["length"]
+        if score < 100:
+            for i, (ws, pat) in enumerate(zip(weight_string, p_prime)):
+                if pat != '.' and pat != ws:
+                    mismatches.append((i, pat, ws))
+            
+            match_type = MATCH.POSITIONAL
+        elif score == 100:
+            match_type = MATCH.EXACT
+    
+    elif len_diff != 0:
+        match_type =
 
-    if branch == "equal":
-        pass
+        if abs(len_diff) == 1:
+            operations = Indel.editops(weight_string, p_prime)
+
+            if len(operations) == 1:
+                correction = {
+                    "operation": operations[0][0],
+                    "src_pos": operations[0][1],
+                    "dst_pos": operations[0][2] 
+                }
+
+    result = {
+        "name":         entry["name"],
+        "score":        score,
+        "match_type":   match_type,
+        "mismatches":   mismatches,
+        "specficity":   entry["specp_prime"],
+        "correction":   correction
+    }
+
+    return result
