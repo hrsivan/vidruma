@@ -67,3 +67,10 @@ def _evaluate_entry(weight_string, entry):
     }
 
     return result
+
+def match_verse(weight_string, meter_db, cutoff=0):
+    results = [_evaluate_entry(weight_string, entry) for entry in meter_db]
+    results = [r for r in results if r["score"] >= cutoff]
+    results.sort(key=lambda r: r["score"], reverse=True)
+
+    return results
