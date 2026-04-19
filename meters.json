@@ -2,7 +2,7 @@
     {
         "family": "Anuṣṭup",
         "name": "Anuṣṭup-Pathyā",
-        "class": "vṛtta",
+        "class": "akṣaravṛtta",
         "type": "ardhasama",
         "length": 8, 
         "p1": "....LGG.",
@@ -12,7 +12,7 @@
     {
         "family": "Anuṣṭup",
         "name": "Anuṣṭup-Vipulā-1",
-        "class": "vṛtta",
+        "class": "akṣaravṛtta",
         "type": "ardhasama",
         "length": 8,
         "p1": ".GLGLLL.",
@@ -22,7 +22,7 @@
     {
         "family": "Anuṣṭup",
         "name": "Anuṣṭup-Vipulā-2",
-        "class": "vṛtta",
+        "class": "akṣaravṛtta",
         "type": "ardhasama",
         "length": 8,
         "p1": ".LGGLLL.",
@@ -32,7 +32,7 @@
     {
         "family": "Anuṣṭup",
         "name": "Anuṣṭup-Vipulā-3",
-        "class": "vṛtta",
+        "class": "akṣaravṛtta",
         "type": "ardhasama",
         "length": 8,
         "p1": ".GLGGLL.",
@@ -42,7 +42,7 @@
     {
         "family": "Anuṣṭup",
         "name": "Anuṣṭup-Vipulā-4",
-        "class": "vṛtta",
+        "class": "akṣaravṛtta",
         "type": "ardhasama",
         "length": 8,
         "p1": ".GLGGGG.",
