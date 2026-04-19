@@ -24,7 +24,6 @@ def scorer(weight_string, p_prime, **kwargs):
     
     return _compare_equal(weight_string, p_prime)
     
-
 def _evaluate_entry(weight_string, entry):
     p_prime = entry["p_prime"]
 
