@@ -13,3 +13,4 @@ https://docs.google.com/document/d/1PbufaSD3cuFoq_OyB0lpUG773DG1SZTK1ilhr-PZvsc/
 4. Paṇavanāma - Paṇavanāmakam
 5. 'Tvaritagati' has been mentioned under length 10 sama-vrtta-s in Chandomañjarī
 6. Sub-types of upajāti
+7. **Handle upajāti-s**
