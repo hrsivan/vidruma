@@ -101,7 +101,9 @@ def get_weight_string(tuple_list):
     return "".join(weight_list)
 
 def pipeline(input):
-    return (get_weight_string(get_weights(syllabify(get_raw(input)))))
+    raw = get_raw(input)
+    syllables = syllabify(raw)
+    syllables_weights = get_weights(syllables)
+    ws = get_weight_string(syllables_weights)
 
-def demo(input):
-    return get_weights(syllabify(get_raw(input)))
+    return ws, syllables_weights
