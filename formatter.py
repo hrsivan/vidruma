@@ -5,9 +5,9 @@ def _pada_position(abs_position, p_lengths):
     pos = 0
     
     for i, l in enumerate(p_lengths):
-        if abs_position < pos + 1:
+        if abs_position < pos + l:
             return i + 1, abs_position - pos + 1
-        pos = pos + 1
+        pos = pos + l
 
     return None, None
 
@@ -41,12 +41,12 @@ def _build_caret_line(syllables_weights, p_mismatches, begin, end):
 def _format_mismatches(mismatches, syllables_weights, p_lengths):
     lines = []
 
-    pada_w_abberation = sorted({_pada_position(m[0], p_lengths) for m in mismatches})
+    pada_w_abberation = sorted({_pada_position(m[0], p_lengths)[0] for m in mismatches})
 
     for p_number in pada_w_abberation:
         pos = 0
         for l in p_lengths[:p_number - 1]:
-            pos += l
+            pos = pos + l
 
         begin = pos
         end = pos + p_lengths[p_number - 1]
@@ -68,16 +68,16 @@ def _format_mismatches(mismatches, syllables_weights, p_lengths):
     
     return "\n".join(lines)
 
-def _format_result(result, syllables_weights, p_length):
+def _format_result(result, syllables_weights, p_lengths):
     lines = []
-
+    
     if result["match_type"] == MATCH.EXACT:
         pass
 
     elif result["match_type"] == MATCH.POSITIONAL:
         if result["mismatches"]:
             lines.append("\tDeviations from canonical pattern:")
-            lines.append(_format_mismatches(result["mismatches"], syllables_weights, p_length))
+            lines.append(_format_mismatches(result["mismatches"], syllables_weights, p_lengths))
 
     elif result["match_type"] == MATCH.INDEL:
         if result["correction"] is not None:
@@ -88,8 +88,6 @@ def _format_result(result, syllables_weights, p_length):
             lines.append("Length anomaly, multiple edits required to make match perfect.")
         
     return "\n".join(lines)
-
-
 
 def format_match_output(weight_string, results, syllables_weights, gap=5):
     top = results[0]
@@ -112,8 +110,8 @@ def format_match_output(weight_string, results, syllables_weights, gap=5):
             
             for i, r in enumerate(competing, 1):
                 output.append(f"\t{i}. {r["name"]:<30} - {r["score"]:.2f}\t[{r["match_type"].name}]")
-                output.append(_format_result(r, syllables_weights, r["length"]))
-                output.append("-"*50)
+                output.append(_format_result(r, syllables_weights, r["lengths"]))
+                output.append("-"*80)
             
     return "\n".join(output)
                 
