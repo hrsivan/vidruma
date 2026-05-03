@@ -14,4 +14,7 @@ https://docs.google.com/document/d/1PbufaSD3cuFoq_OyB0lpUG773DG1SZTK1ilhr-PZvsc/
 5. 'Tvaritagati' has been mentioned under length 10 sama-vrtta-s in Chandomañjarī
 6. Sub-types of upajāti
 7. **Handle upajāti-s**
-8. **Sloka**
+8. **Śloka**
+9. Pramuditavadanā - Cañcalākṣikā, Mandākinī
+10. Jaladharamālā - Kantotpīḍā
+11. Vasantatilakā - Siṃhonnatā (Kāśyapa), Uddharṣiṇī (Saitava), Madhumādhavī (Rāma)

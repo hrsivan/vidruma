@@ -191,10 +191,438 @@
 
     {
         "family": "Triṣṭup",
-        "name": "S",
+        "name": "Śālinī",
         "class": "varṇavṛtta",
         "type": "sama",
         "length": 11,
-        "p1": "LLLLGLLGLLG"
+        "p1": "GGGGGLGGLGG",
+        "yati": [3]
+    },
+
+    {
+        "family": "Triṣṭup",
+        "name": "Vātormī",
+        "class": "varṇavṛtta",
+        "type": "sama",
+        "length": 11,
+        "p1": "GGGGLLGGLGG",
+        "yati": [3]
+    },
+
+    {
+        "family": "Triṣṭup",
+        "name": "Śrī",
+        "class": "varṇavṛtta",
+        "type": "sama",
+        "length": 11,
+        "p1": "GLLGGLLLLGG",
+        "yati": [4]
+    }, 
+
+    {
+        "family": "Triṣṭup",
+        "name": "Bhramaravilasitā",
+        "class": "varṇavṛtta",
+        "type": "sama",
+        "length": 11,
+        "p1": "GGGGLLLLLLG",
+        "yati": [3]
+    },
+
+    {
+        "family": "Triṣṭup",
+        "name": "Rathoddhatā",
+        "class": "varṇavṛtta",
+        "type": "sama",
+        "length": 11,
+        "p1": "GLGLLLGLGLG"
+    },
+
+    {
+        "family": "Triṣṭup",
+        "name": "Svāgatā",
+        "class": "varṇavṛtta",
+        "type": "sama",
+        "length": 11,
+        "p1": "GLGLLLGLLGG"
+    },
+
+    {
+        "family": "Triṣṭup",
+        "name": "Vṛttā",
+        "class": "varṇavṛtta",
+        "type": "sama",
+        "length": 11,
+        "p1": "LLLLLLLLGGG",
+        "yati": [3]
+    },
+
+    {
+        "family": "Triṣṭup",
+        "name": "Bhadrikā",
+        "class": "varṇavṛtta",
+        "type": "sama",
+        "length": 11,
+        "p1": "LLLLLLGLGLG"
+    },
+
+    {
+        "family": "Triṣṭup",
+        "name": "Śyenikā",
+        "class": "varṇavṛtta",
+        "type": "sama",
+        "length": 11,
+        "p1": "GLGLGLGLGLG"
+    },
+
+    {
+        "family": "Triṣṭup",
+        "name": "Mauktikamālā",
+        "class": "varṇavṛtta",
+        "type": "sama",
+        "length": 11,
+        "p1": "GLLGGLLLLGG",
+        "yati": []
+    },
+
+    {
+        "family": "Triṣṭup",
+        "name": "Upasthitam",
+        "class": "varṇavṛtta",
+        "type": "sama",
+        "length": 11,
+        "p1": "LGLLLGGGLGG"
+    },
+
+    {
+        "family": "Jagatī",
+        "name": "Candravartma",
+        "class": "varṇavṛtta",
+        "type": "sama",
+        "length": 12,
+        "p1": "GLGLLLGLLLLG",
+        "yati": [3]
+    },
+
+    {
+        "family": "Jagatī",
+        "name": "Vaṃśastham",
+        "class": "varṇavṛtta",
+        "type": "sama",
+        "length": 12,
+        "p1": "LGLGGLLGLGLG"
+    },
+
+    {
+        "family": "Jagatī",
+        "name": "Indravaṃśā",
+        "class": "varṇavṛtta",
+        "type": "sama",
+        "length": 12,
+        "p1": "GGLGGLLGLGLG"
+    },
+
+    {
+        "family": "Jagatī",
+        "name": "Toṭakam",
+        "class": "varṇavṛtta",
+        "type": "sama",
+        "length": 12,
+        "p1": "LLGLLGLLGLLG"
+    },
+
+    {
+        "family": "Jagatī",
+        "name": "Drutavilambitam",
+        "class": "varṇavṛtta",
+        "type": "sama",
+        "length": 12,
+        "p1": "LLLGLLGLLGLG"
+    },
+
+    {
+        "family": "Jagatī",
+        "name": "Puṭaḥ",
+        "class": "varṇavṛtta",
+        "type": "sama",
+        "length": 12,
+        "p1": "LLLLLLGGGLGG",
+        "yati": [7]
+    },
+
+    {
+        "family": "Jagatī",
+        "name": "Pramuditavadanā",
+        "class": "varṇavṛtta",
+        "type": "sama",
+        "length": 12,
+        "p1": "LLLLLLGLGGLG"
+    },
+
+    {
+        "family": "Jagatī",
+        "name": "Kusumavicitrā",
+        "class": "varṇavṛtta",
+        "type": "sama",
+        "length": 12,
+        "p1": "LLLLGGLLLLGG"
+    },
+
+    {
+        "family": "Jagatī",
+        "name": "Jaloddhatagatiḥ",
+        "class": "varṇavṛtta",
+        "type": "sama",
+        "length": 12,
+        "p1": "LGLLLGLGLLLG",
+        "yati": [5]
+    },
+
+    {
+        "family": "Jagatī",
+        "name": "Bhujaṅgaprayātam",
+        "class": "varṇavṛtta",
+        "type": "sama",
+        "length": 12,
+        "p1": "LGGLGGLGGLGG"
+    },
+    
+    {
+        "family": "Jagatī",
+        "name": "Sragviṇī",
+        "class": "varṇavṛtta",
+        "type": "sama",
+        "length": 12,
+        "p1": "GLGGLGGLGGLG"
+    },
+
+    {
+        "family": "Jagatī",
+        "name": "Priyaṃvadā",
+        "class": "varṇavṛtta",
+        "type": "sama",
+        "length": 12,
+        "p1": "LLLGLLLGLGLG"
+    },
+
+    {
+        "family": "Jagatī",
+        "name": "Maṇimālā",
+        "class": "varṇavṛtta",
+        "type": "sama",
+        "length": 12,
+        "p1": "GGLLGGGGLLGG",
+        "yati": [5]
+    },
+
+    {
+        "family": "Jagatī",
+        "name": "Lalitā",
+        "class": "varṇavṛtta",
+        "type": "sama",
+        "length": 12,
+        "p1": "GGLGLLLGLGLG"
+    },
+
+    {
+        "family": "Jagatī",
+        "name": "Mauktikadāma",
+        "class": "varṇavṛtta",
+        "type": "sama",
+        "length": 12,
+        "p1": "LGLLGLLGLLGL"
+    },
+
+    {
+        "family": "Jagatī",
+        "name": "Vibhāvarī",
+        "class": "varṇavṛtta",
+        "type": "sama",
+        "length": 12,
+        "p1": "LGLGLGLGLGLG"
+    },
+
+    {
+        "family": "Jagatī",
+        "name": "Pramitākṣarā",
+        "class": "varṇavṛtta",
+        "type": "sama",
+        "length": 12,
+        "p1": "LLGLGLLLGLLG"
+    },
+
+    {
+        "family": "Jagatī",
+        "name": "Ujjvalā",
+        "class": "varṇavṛtta",
+        "type": "sama",
+        "length": 12,
+        "p1": "LLLLLLGLLGLG"
+    },
+
+    {
+        "family": "Jagatī",
+        "name": "Vaiśvadevī",
+        "class": "varṇavṛtta",
+        "type": "sama",
+        "length": 12,
+        "p1": "GGGGGGLGGLGG",
+        "yati": [4]
+    },
+
+    {
+        "family": "Jagatī",
+        "name": "Jaladharamālā",
+        "class": "varṇavṛtta",
+        "type": "sama",
+        "length": 12,
+        "p1": "GGGGLLLLGGGG"
+    },
+
+    {
+        "family": "Jagatī",
+        "name": "Navamālinī",
+        "class": "varṇavṛtta",
+        "type": "sama",
+        "length": 12,
+        "p1": "LLLLGLGLLLGG",
+        "yati": [7]
+    },
+
+    {
+        "family": "Jagatī",
+        "name": "Prabhā",
+        "class": "varṇavṛtta",
+        "type": "sama",
+        "length": 12,
+        "p1": "LLLLLLGLGGLG",
+        "yati": [6]
+    },
+
+    {
+        "family": "Jagatī",
+        "name": "Mālatī",
+        "class": "varṇavṛtta",
+        "type": "sama",
+        "length": 12,
+        "p1": "LLLLGLLGLGLG",
+        "yati": [4]
+    },
+
+    {
+        "family": "Jagatī",
+        "name": "Tāmarasam",
+        "class": "varṇavṛtta",
+        "type": "sama",
+        "length": 12,
+        "p1": "LLLLGLLGLLGG"
+    },
+
+    {
+        "family": "AtiJagatī",
+        "name": "Kṣamā",
+        "class": "varṇavṛtta",
+        "type": "sama",
+        "length": 13,
+        "p1": "LLLLLLGGLGGLG",
+        "yati": [6]
+    },
+
+    {
+        "family": "Atijagatī",
+        "name": "Praharṣiṇī",
+        "class": "varṇavṛtta",
+        "type": "sama",
+        "length": 12,
+        "p1": "GGGLLLLGLGLGG",
+        "yati": [2]
+    },
+
+    {
+        "family": "Atijagatī",
+        "name": "Rucirā",
+        "class": "varṇavṛtta",
+        "type": "sama",
+        "length": 13,
+        "p1": "LGLGLLLLGGLGG",
+        "yati": [3]
+    },
+
+    {
+        "family": "Atijagatī",
+        "name": "Mattamayūram",
+        "class": "varṇavṛtta",
+        "type": "sama",
+        "length": 13,
+        "p1": "GGGGGLLGGLLGG",
+        "yati": [3]
+    },
+
+    {
+        "family": "Atijagatī",
+        "name": "Mañjubhāṣiṇī",
+        "class": "varṇavṛtta",
+        "type": "sama",
+        "length": 13,
+        "p1": "LLGLGLLLGLGLG"
+    },
+
+    {
+        "family": "Atijagatī",
+        "name": "Candrikā",
+        "class": "varṇavṛtta",
+        "type": "sama",
+        "length": 13,
+        "p1": "LLLLLLGGLGGLG",
+        "yati": [6]
+    },
+
+    {
+        "family": "Śakvarī",
+        "name": "Asambādhā",
+        "class": "varṇavṛtta",
+        "type": "sama",
+        "length": 14,
+        "p1": "GGGGGLLLLLLGGG",
+        "yati": [4]
+    },
+
+    {
+        "family": "Śakvarī",
+        "name": "Aparājitā",
+        "class": "varṇavṛtta",
+        "type": "sama",
+        "length": 14,
+        "p1": "LLLLLLGLGLLGLG",
+        "yati": [6]
+    },
+
+    {
+        "family": "Śakvarī",
+        "name": "Praharaṇakalikā",
+        "class": "varṇavṛtta",
+        "type": "sama",
+        "length": 14,
+        "p1": "LLLLLLGLLLLLLG",
+        "yati": [6]
+    },
+
+    {
+        "family": "Śakvarī",
+        "name": "Vasantatilakā",
+        "class": "varṇavṛtta",
+        "type": "sama",
+        "length": 14,
+        "p1": "GGLGLLLGLLGLGG"
+    },
+
+    {
+        "family": "Atiśakvarī",
+        "name": "",
+        "class": "varṇavṛtta",
+        "type": "sama",
+        "length": 16,
+        "p1": ""
     }
+
 ]
