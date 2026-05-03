@@ -13,9 +13,9 @@ def _validate(entry):   # this will change depending on class!!
     if entry["class"] == "varṇavṛtta":
         if entry["type"] == "sama":    
                 if len(entry["p1"]) != entry["length"]:
-                    raise ValueError(f"{entry["name"]}: {entry["p1"]} length mismatch")
+                    raise ValueError(f"{entry['name']}: {entry['p1']} length mismatch")
                 if not all(ch in valid_chars for ch in entry["p1"]):
-                    raise ValueError(f"{entry['name']}: {entry["p1"]} contains invalid characters")
+                    raise ValueError(f"{entry['name']}: {entry['p1']} contains invalid characters")
             
         
 def _to_regex(pattern):

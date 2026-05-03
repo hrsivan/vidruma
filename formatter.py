@@ -94,8 +94,19 @@ def format_match_output(weight_string, results, syllables_weights, gap=5):
     output = [f"Weight string: {weight_string}\n"]
 
     if top["score"] == 100.0:
-        output.append(f"Identified metre: {top["name"]}")
-        output.append("This is an exact match!")
+        perfects = [r for r in results if r["score"] == top["score"]]
+
+        if len(perfects) == 1:
+            output.append(f"Identified metre: {top["name"]}")
+            output.append("This is an exact match!")
+
+        else:
+            output.append(f"There are multiple metres which match perfectly. The difference is made by yati.")
+
+            for i, r in enumerate(perfects, 1):
+                output.append(f"\t{i}. {r["name"]:<30}")
+                # MAKE A CALL TO VERSE PRINTER output.append()
+                output.append("-"*80)
     
     else:
         competing = [r for r in results if r["score"] >= top["score"] - gap]
