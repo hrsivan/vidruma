@@ -46,12 +46,16 @@ def load_meter_dictionary(filepath):
 
         meter = dict(entry)
 
+        if "yati" not in meter:
+            meter["yati"] = []
+
         if meter["class"] == "varṇavṛtta":
             if meter["type"] == "sama":
                 p1 = meter["p1"][:-1] + '.'
                 p_prime = p1 * 4
-
+                
                 lengths = [meter["length"]] * 4
+                yatis = [meter["yati"]] * 4
             else: # add other types, viṣama etc
                 pass
         # add mātravṛtta-s
@@ -62,6 +66,7 @@ def load_meter_dictionary(filepath):
         meter["specp_prime"] = _specificity(p_prime)
 
         meter["lengths"] = lengths
+        meter["yatis"] = yatis
 
         db.append(meter)
     
