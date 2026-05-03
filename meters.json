@@ -519,7 +519,7 @@
     },
 
     {
-        "family": "AtiJagatī",
+        "family": "Atijagatī",
         "name": "Kṣamā",
         "class": "varṇavṛtta",
         "type": "sama",
@@ -533,7 +533,7 @@
         "name": "Praharṣiṇī",
         "class": "varṇavṛtta",
         "type": "sama",
-        "length": 12,
+        "length": 13,
         "p1": "GGGLLLLGLGLGG",
         "yati": [2]
     },
@@ -721,16 +721,5 @@
         "type": "sama",
         "length": 16,
         "p1": "LGLGLGLGLGLGLGLG"
-    },
-
-    {
-        "family": "Aṣṭiḥ",
-        "name": "",
-        "class": "varṇavṛtta",
-        "type": "sama",
-        "length": 16,
-        "p1": "",
-        "yati": []
     }
-
 ]
