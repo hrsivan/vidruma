@@ -2,7 +2,7 @@ import json
 import re
 
 def _validate(entry):   # this will change depending on class!!
-    required = ["family", "name", "class", "length", "type", "p1"]
+    required = ["name", "class", "length", "type", "p1"]
 
     for field in required:
         if field not in entry:
@@ -46,18 +46,31 @@ def load_meter_dictionary(filepath):
 
         meter = dict(entry)
 
-        if "yati" not in meter:
-            meter["yati"] = []
 
-        if meter["class"] == "varṇavṛtta":
+        if meter["class"] == "varṇavṛtta" or meter["class"] == "śloka":
             if meter["type"] == "sama":
                 p1 = meter["p1"][:-1] + '.'
                 p_prime = p1 * 4
                 
                 lengths = [meter["length"]] * 4
-                yatis = [meter["yati"]] * 4
+                if "yati" not in meter:
+                    yatis = [[]] * 4
+                else:
+                    yatis = [meter["yati"]] * 4
+
+            elif meter["type"] == "ardhasama":
+                p1 = meter["p1"][:-1] + '.'
+                p2 = meter["p2"][:-1] + '.'
+                p_prime = (p1 + p2) * 2
+
+                lengths = meter["length"] * 2
+                if "yati" not in meter:
+                    yatis = [[]] * 4
+                else:
+                    yatis = [meter["yati"]] * 2
+
             else: # add other types, viṣama etc
-                pass
+                print(f"THIS IS UNACCOUNTED FOR: {meter["name"]}")
         # add mātravṛtta-s
 
         # p_prime = P'. repstar = regex compiled pstar string
