@@ -1,33 +1,36 @@
 from syllabifier import syllable
 from matcher import MATCH
 
-def _pada_position(abs_position, p_length):
-    p_number = (abs_position // p_length) + 1
-    pos_in_p = (abs_position % p_length) + 1
-    return (p_number, pos_in_p)
+def _pada_position(abs_position, p_lengths):
+    pos = 0
+    
+    for i, l in enumerate(p_lengths):
+        if abs_position < pos + 1:
+            return i + 1, abs_position - pos + 1
+        pos = pos + 1
 
-def _build_caret_line(syllables_weights, mismatches, p_length, p_number):
-    # get syllables for pāda numbered p_number
-    begin = (p_number - 1) * p_length
-    end = p_number * p_length
+    return None, None
+
+def _build_caret_line(syllables_weights, p_mismatches, begin, end):
+    # get the pāda for pāda numbered p_number
     pada_pairs = syllables_weights[begin:end]
 
     pada = "".join(t.name for t in pada_pairs)
 
     syllable_start = []
     pos = 0
+
     for t in pada_pairs:
         syllable_start.append(pos)
         pos = pos + len(t.name)
 
-    mismatchat = {
-        m[0] % p_length
-        for m in mismatches
-        if m[0] // p_length == p_number - 1
+    mismatch_at = {
+        m[0] - begin
+        for m in p_mismatches
     }
 
     carets = [" "] * len(pada)
-    for i in mismatchat:
+    for i in mismatch_at:
         start = syllable_start[i]
         length = len(pada_pairs[i].name)
         for j in range(start, start + length):
@@ -35,21 +38,30 @@ def _build_caret_line(syllables_weights, mismatches, p_length, p_number):
 
     return pada, "".join(carets)
 
-def _format_mismatches(mismatches, syllables_weights, p_length):
+def _format_mismatches(mismatches, syllables_weights, p_lengths):
     lines = []
 
-    pada_w_abberation = sorted({m[0] // p_length + 1 for m in mismatches})
+    pada_w_abberation = sorted({_pada_position(m[0], p_lengths) for m in mismatches})
 
-    for pada_i in pada_w_abberation:
-        pada, carets = _build_caret_line(syllables_weights, mismatches, p_length, pada_i)
-        lines.append(f"\tPāda {pada_i}:")
+    for p_number in pada_w_abberation:
+        pos = 0
+        for l in p_lengths[:p_number - 1]:
+            pos += l
+
+        begin = pos
+        end = pos + p_lengths[p_number - 1]
+
+        p_mismatches = [m for m in mismatches if begin <= m[0] < end]
+
+        pada, carets = _build_caret_line(syllables_weights, p_mismatches, begin, end)
+
+        lines.append(f"\tPāda {p_number}:")
         lines.append(f"\t\t{pada}")
         lines.append(f"\t\t{carets}")
 
-        pada_mismatches = [m for m in mismatches if m[0] // p_length + 1 == pada_i]
 
-        for pos, expected, found in pada_mismatches:
-            _, within = _pada_position(pos, p_length)
+        for pos, expected, found in p_mismatches:
+            _, within = _pada_position(pos, p_lengths)
             lines.append(f"\tPosition {within} - expected {expected}, found {found}")
 
         lines.append("")
@@ -77,25 +89,23 @@ def _format_result(result, syllables_weights, p_length):
         
     return "\n".join(lines)
 
+
+
 def format_match_output(weight_string, results, syllables_weights, gap=5):
-    top_score = results[0]["score"]
-    top_type = results[0]["match_type"]
-    p_length = results[0]["length"]
+    top = results[0]
     output = [f"Weight string: {weight_string}\n"]
 
-    if top_score == 100.0:
-        top = results[0]
+    if top["score"] == 100.0:
         output.append(f"Identified metre: {top["name"]}")
         output.append("This is an exact match!")
     
     else:
-        ### CLEAN THIS UP. Handle =1 case better
-        competing = [r for r in results if r["score"] >= top_score - gap]
+        competing = [r for r in results if r["score"] >= top["score"] - gap]
 
         if len(competing) == 1:
-            output.append(f"Most likely metre: {results[0]["name"]}\t{top_score:.2f}")
+            output.append(f"Most likely metre: {top["name"]}\t{top["score"]:.2f}")
             output.append("No close competitors. This is a confident identification.")
-            output.append(_format_result(results[0], syllables_weights, results[0]["length"]))
+            output.append(_format_result(top, syllables_weights, top["lengths"]))
 
         else:
             output.append("This is an ambiguous verse. The following are close competitors:\n")

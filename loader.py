@@ -48,7 +48,10 @@ def load_meter_dictionary(filepath):
 
         if meter["class"] == "varṇavṛtta":
             if meter["type"] == "sama":
-                p_prime = meter["p1"] * 4
+                p1 = meter["p1"][:-1] + '.'
+                p_prime = p1 * 4
+
+                lengths = [meter["length"]] * 4
             else: # add other types, viṣama etc
                 pass
         # add mātravṛtta-s
@@ -57,6 +60,8 @@ def load_meter_dictionary(filepath):
         meter["p_prime"] = p_prime
         meter["rep_prime"] = _to_regex(p_prime)
         meter["specp_prime"] = _specificity(p_prime)
+
+        meter["lengths"] = lengths
 
         db.append(meter)
     

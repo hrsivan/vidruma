@@ -59,7 +59,7 @@ def _evaluate_entry(weight_string, entry):
 
     result = {
         "name":         entry["name"],
-        "length":       entry["length"],
+        "lengths":      entry["lengths"],
         "score":        score,
         "match_type":   match_type,
         "mismatches":   mismatches,
