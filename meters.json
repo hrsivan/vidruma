@@ -721,5 +721,124 @@
         "type": "sama",
         "length": 16,
         "p1": "LGLGLGLGLGLGLGLG"
+    },
+
+    {
+        "family": "Atyaṣṭiḥ",
+        "name": "Śikhariṇī",
+        "class": "varṇavṛtta",
+        "type": "sama",
+        "length": 17,
+        "p1": "LGGGGGLLLLLGGLLLG",
+        "yati": [5]
+    },
+
+    {
+        "family": "Atyaṣṭiḥ",
+        "name": "Pṛthvī",
+        "class": "varṇavṛtta",
+        "type": "sama",
+        "length": 17,
+        "p1": "LGLLLGLGLLLGLGGLG",
+        "yati": [7]
+    },
+
+    {
+        "family": "Atyaṣṭiḥ",
+        "name": "Vaṃśapatrapatitam",
+        "class": "varṇavṛtta",
+        "type": "sama",
+        "length": 17,
+        "p1": "GLLGLGLLLGLLLLLLG",
+        "yati": [9]
+    },
+
+    {
+        "family": "Atyaṣṭiḥ",
+        "name": "Hariṇī",
+        "class": "varṇavṛtta",
+        "type": "sama",
+        "length": 17,
+        "p1": "LLLLLGGGGGLGLLGLG",
+        "yati": [5, 9]
+    },
+{
+        "family": "Atyaṣṭiḥ",
+        "name": "Mandākrāntā",
+        "class": "varṇavṛtta",
+        "type": "sama",
+        "length": 17,
+        "p1": "GGGGLLLLLGGLGGLGG",
+        "yati": [3, 9]
+    },
+
+    {
+        "family": "Atyaṣṭiḥ",
+        "name": "Narkuṭakam",
+        "class": "varṇavṛtta",
+        "type": "sama",
+        "length": 17,
+        "p1": "LLLLGLGLLLGLLGLLG",
+        "yati": [6]
+    },
+
+    {
+        "family": "Atyaṣṭiḥ",
+        "name": "Kokilakam",
+        "class": "varṇavṛtta",
+        "type": "sama",
+        "length": 17,
+        "p1": "LLLLGLGLLLGLLGLLG",
+        "yati": [6, 12]
+    },
+
+    {
+        "family": "Dhṛtiḥ",
+        "name": "Kusumitalatāvellitā",
+        "class": "varṇavṛtta",
+        "type": "sama",
+        "length": 18,
+        "p1": "GGGGGLLLLLGGLGGLGG",
+        "yati": [4, 10]
+    },
+
+    {
+        "family": "Atidhṛtiḥ",
+        "name": "Meghavisphūrjitā",
+        "class": "varṇavṛtta",
+        "type": "sama",
+        "length": 19,
+        "p1": "LGGGGGLLLLLGGLGGLGG",
+        "yati": [5, 11]
+    },
+
+    {
+        "family": "Atidhṛtiḥ",
+        "name": "Śārdūlavikrīḍitam",
+        "class": "varṇavṛtta",
+        "type": "sama",
+        "length": 19,
+        "p1": "GGGLLGLGLLLGGGLGGLG",
+        "yati": [6]
+    },
+
+    {
+        "family": "Kṛtiḥ",
+        "name": "Suvadanā",
+        "class": "varṇavṛtta",
+        "type": "sama",
+        "length": 20,
+        "p1": "GGGGLGGLLLLLLGGGLLLG",
+        "yati": [6, 13]
+    },
+
+    {
+        "family": "Kṛtiḥ",
+        "name": "Vṛttam",
+        "class": "varṇavṛtta",
+        "type": "sama",
+        "length": 20,
+        "p1": "GLGLGLGLGLGLGLGLGLGL"
     }
+
 ]
