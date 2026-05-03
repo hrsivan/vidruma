@@ -1,6 +1,16 @@
 [
     {
         "family": "Anuṣṭup",
+        "name": "Ślokaḥ",
+        "class": "Ślokaḥ",
+        "type": "ślokavṛtta",
+        "length": 8,
+        "p1": "....LGG.",
+        "p2": "....LGL."
+    },
+
+    {
+        "family": "Anuṣṭup",
         "name": "Vidyunmālā",
         "class": "varṇavṛtta",
         "type": "sama",
@@ -839,6 +849,106 @@
         "type": "sama",
         "length": 20,
         "p1": "GLGLGLGLGLGLGLGLGLGL"
+    },
+
+    {
+        "family": "Prakṛtiḥ",
+        "name": "Sragdharā",
+        "class": "varṇavṛtta",
+        "type": "sama",
+        "length": 21,
+        "p1": "GGGGLGGLLLLLLGGLGGLGG",
+        "yati": [6, 13]
+    },
+
+    {
+        "family": "Ākṛtiḥ",
+        "name": "Bhadrakam",
+        "class": "varṇavṛtta",
+        "type": "sama",
+        "length": 22,
+        "p1": "GLLGLGLLLGLGLLLGLGLLLG",
+        "yati": [9]
+    },
+
+    {
+        "family": "Vikṛtiḥ",
+        "name": "Aśvalalitam",
+        "class": "varṇavṛtta",
+        "type": "sama",
+        "length": 23,
+        "p1": "LLLLGLGLLLGLGLLLGLGLLLG",
+        "yati": [10]
+    },
+
+    {
+        "family": "Vikṛtiḥ",
+        "name": "Mattākrīḍā",
+        "class": "varṇavṛtta",
+        "type": "sama",
+        "length": 23,
+        "p1": "GGGGGGGGLLLLLLLLLLLLLLG",
+        "yati": [7, 12]
+    },
+
+    {
+        "family": "Saṅkṛtiḥ",
+        "name": "Tanvī",
+        "class": "varṇavṛtta",
+        "type": "sama",
+        "length": 24,
+        "p1": "GLLGGLLLLLLGGLLGLLLLLLGG",
+        "yati": [4, 11]
+    },
+
+    {
+        "family": "Atikṛtiḥ",
+        "name": "Krauñcapadā",
+        "class": "varṇavṛtta",
+        "type": "sama",
+        "length": 25,
+        "p1": "GLLGGGLLGGLLLLLLLLLLLLLLG",
+        "yati": [4, 9, 17]
+    },
+
+    {
+        "family": "Utkṛtiḥ",
+        "name": "Bhujaṅgavijṛmbhitam",
+        "class": "varṇavṛtta",
+        "type": "sama",
+        "length": 26,
+        "p1": "GGGGGGGGLLLLLLLLLLGLGLLGLG",
+        "yati": [7, 18]
+    },
+
+    {
+        "family": "Utkṛtiḥ",
+        "name": "Apavāhaḥ",
+        "class": "varṇavṛtta",
+        "type": "sama",
+        "length": 26,
+        "p1": "GGGLLLLLLLLLLLLLLLLLLLLGGG",
+        "yati": [8, 14, 20]
+    },
+
+    {
+        "family": "Utkṛtiḥ",
+        "name": "",
+        "class": "varṇavṛtta",
+        "type": "sama",
+        "length": 26,
+        "p1": "",
+        "yati": []
+    },
+
+    {
+        "family": "Utkṛtiḥ",
+        "name": "",
+        "class": "varṇavṛtta",
+        "type": "sama",
+        "length": 26,
+        "p1": "",
+        "yati": []
     }
 
 ]
