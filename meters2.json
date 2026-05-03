@@ -1,0 +1,250 @@
+[
+    {
+        "family": "Anuṣṭup",
+        "name": "Anuṣṭup-Pathyā",
+        "class": "akṣaravṛtta",
+        "type": "ardhasama",
+        "length": 8, 
+        "p1": "....LGG.",
+        "p2": "....LGL."
+    },
+
+    {
+        "family": "Anuṣṭup",
+        "name": "Anuṣṭup-Vipulā-1",
+        "class": "akṣaravṛtta",
+        "type": "ardhasama",
+        "length": 8,
+        "p1": ".GLGLLL.",
+        "p2": "....LGL."
+    },
+
+    {
+        "family": "Anuṣṭup",
+        "name": "Anuṣṭup-Vipulā-2",
+        "class": "akṣaravṛtta",
+        "type": "ardhasama",
+        "length": 8,
+        "p1": ".LGGLLL.",
+        "p2": "....LGL."
+    },
+
+    {
+        "family": "Anuṣṭup",
+        "name": "Anuṣṭup-Vipulā-3",
+        "class": "akṣaravṛtta",
+        "type": "ardhasama",
+        "length": 8,
+        "p1": ".GLGGLL.",
+        "p2": "....LGL."
+    },
+
+    {
+        "family": "Anuṣṭup",
+        "name": "Anuṣṭup-Vipulā-4",
+        "class": "akṣaravṛtta",
+        "type": "ardhasama",
+        "length": 8,
+        "p1": ".GLGGGG.",
+        "p2": "....LGL."
+    },
+    
+    {
+        "family": "Anuṣṭup",
+        "name": "Vidyunmālā",
+        "class": "varṇavṛtta",
+        "type": "sama",
+        "length": 8,
+        "p1": "GGGGGGGG",
+        "yati": [3]
+    },
+
+    {
+        "family": "Anuṣṭup",
+        "name": "Māṇavakam",
+        "class": "varṇavṛtta",
+        "type": "sama",
+        "length": 8,
+        "p1": "GLLGGLLG",
+        "yati": [3]
+    },
+
+    {
+        "family": "Anuṣṭup",
+        "name": "Haṁsarutam",
+        "class": "varṇavṛtta",
+        "type": "sama",
+        "length": 8,
+        "p1": "GGGLLLGG"
+    },
+
+    {
+        "family": "Anuṣṭup",
+        "name": "Samānikā",
+        "class": "varṇavṛtta",
+        "type": "sama",
+        "length": 8,
+        "p1": "GLGLGLGL"
+    },
+
+    {
+        "family": "Anuṣṭup",
+        "name": "Pramāṇikā",
+        "class": "varṇavṛtta",
+        "type": "sama",
+        "length": 8,
+        "p1": "LGLGLGLG"
+    },
+
+    {
+        "family": "Bṛhatī",
+        "name": "Halamukhī",
+        "class": "varṇavṛtta",
+        "type": "sama",
+        "length": 9,
+        "p1": "GLGLLLLLG",
+        "yati": [2]
+    },
+
+    {
+        "family": "Bṛhatī",
+        "name": "Halamukhī",
+        "class": "varṇavṛtta",
+        "type": "sama",
+        "length": 9,
+        "p1": "LLLLLLGGG",
+        "yati": [6]
+    },
+
+    {
+        "family": "Paṅkti",
+        "name": "Śuddhavirāṭ",
+        "class": "varṇavṛtta",
+        "type": "sama",
+        "length": 10,
+        "p1": "GGGLLGLGLG"
+    }, 
+
+    {
+        "family": "Paṅkti",
+        "name": "Paṇavanāma",
+        "class": "varṇavṛtta",
+        "type": "sama",
+        "length": 10,
+        "p1": "GGGLLLLGGG",
+        "yati": [4]
+    },
+
+    {
+        "family": "Paṅkti",
+        "name": "Mayūrasāriṇī",
+        "class": "varṇavṛtta",
+        "type": "sama",
+        "length": 10,
+        "p1": "GLGLGLGLGG"
+    },
+
+    {
+        "family": "Paṅkti",
+        "name": "Rukmavatī",
+        "class": "varṇavṛtta",
+        "type": "sama",
+        "length": 10,
+        "p1": "GLLGGGLLGG"
+    },
+
+    {
+        "family": "Paṅkti",
+        "name": "Rukmavatī",
+        "class": "varṇavṛtta",
+        "type": "sama",
+        "length": 10,
+        "p1": "GLLGGGLLGG"
+    },
+
+    {
+        "family": "Paṅkti",
+        "name": "Mattā",
+        "class": "varṇavṛtta",
+        "type": "sama",
+        "length": 10,
+        "p1": "GGGGLLLLGG",
+        "yati": [3]
+    },
+
+    {
+        "family": "Paṅkti",
+        "name": "Manoramā",
+        "class": "varṇavṛtta",
+        "type": "sama",
+        "length": 10,
+        "p1": "LLLGLGLGLG",
+        "yati": [3]
+    },
+
+    {
+        "family": "Paṅkti",
+        "name": "Upasthitā",
+        "class": "varṇavṛtta",
+        "type": "sama",
+        "length": 10,
+        "p1": "GGLLGLLGLG",
+        "yati": [1]
+    },
+
+    {
+        "family": "Paṅkti",
+        "name": "Upasthitā",
+        "class": "varṇavṛtta",
+        "type": "sama",
+        "length": 10,
+        "p1": "GGLLGLLGLG",
+        "yati": [1]
+    },
+
+    {
+        "family": "Triṣṭup",
+        "name": "Indravajrā",
+        "class": "varṇavṛtta",
+        "type": "sama",
+        "length": 11,
+        "p1": "GGLGGLLGLGG"
+    },
+
+    {
+        "family": "Triṣṭup",
+        "name": "Upendravajrā",
+        "class": "varṇavṛtta",
+        "type": "sama",
+        "length": 11,
+        "p1": "LGLGGLLGLGG"
+    },
+
+    {
+        "family": "Triṣṭup",
+        "name": "Sumukhī",
+        "class": "varṇavṛtta",
+        "type": "sama",
+        "length": 11,
+        "p1": "LLLLGLLGLLG",
+        "yati": [4]
+    },
+
+    {
+        "family": "Triṣṭup",
+        "name": "Dodhakam",
+        "class": "varṇavṛtta",
+        "type": "sama",
+        "length": 11,
+        "p1": "LLLLGLLGLLG"
+    },
+
+    {
+        "family": "Triṣṭup",
+        "name": "S",
+        "class": "varṇavṛtta",
+        "type": "sama",
+        "length": 11,
+        "p1": "LLLLGLLGLLG"
+    }
+]
