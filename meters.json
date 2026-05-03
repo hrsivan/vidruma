@@ -218,6 +218,33 @@
         "type": "sama",
         "length": 11,
         "p1": "LGLGGLLGLGG"
-    }
+    },
 
+    {
+        "family": "Triṣṭup",
+        "name": "Sumukhī",
+        "class": "varṇavṛtta",
+        "type": "sama",
+        "length": 11,
+        "p1": "LLLLGLLGLLG",
+        "yati": [4]
+    },
+
+    {
+        "family": "Triṣṭup",
+        "name": "Dodhakam",
+        "class": "varṇavṛtta",
+        "type": "sama",
+        "length": 11,
+        "p1": "LLLLGLLGLLG"
+    },
+
+    {
+        "family": "Triṣṭup",
+        "name": "S",
+        "class": "varṇavṛtta",
+        "type": "sama",
+        "length": 11,
+        "p1": "LLLLGLLGLLG"
+    }
 ]
