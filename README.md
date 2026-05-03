@@ -18,3 +18,4 @@ https://docs.google.com/document/d/1PbufaSD3cuFoq_OyB0lpUG773DG1SZTK1ilhr-PZvsc/
 9. Pramuditavadanā - Cañcalākṣikā, Mandākinī
 10. Jaladharamālā - Kantotpīḍā
 11. Vasantatilakā - Siṃhonnatā (Kāśyapa), Uddharṣiṇī (Saitava), Madhumādhavī (Rāma)
+12. Narkuṭakam - Nardaṭakam, Markaṭakam
