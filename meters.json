@@ -2,9 +2,9 @@
     {
         "family": "Anuṣṭup",
         "name": "Ślokaḥ",
-        "class": "Ślokaḥ",
-        "type": "ślokavṛtta",
-        "length": 8,
+        "class": "śloka",
+        "type": "ardhasama",
+        "length": [8, 8],
         "p1": "....LGG.",
         "p2": "....LGL."
     },
