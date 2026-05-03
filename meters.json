@@ -1,56 +1,6 @@
 [
     {
         "family": "Anuṣṭup",
-        "name": "Anuṣṭup-Pathyā",
-        "class": "akṣaravṛtta",
-        "type": "ardhasama",
-        "length": 8, 
-        "p1": "....LGG.",
-        "p2": "....LGL."
-    },
-
-    {
-        "family": "Anuṣṭup",
-        "name": "Anuṣṭup-Vipulā-1",
-        "class": "akṣaravṛtta",
-        "type": "ardhasama",
-        "length": 8,
-        "p1": ".GLGLLL.",
-        "p2": "....LGL."
-    },
-
-    {
-        "family": "Anuṣṭup",
-        "name": "Anuṣṭup-Vipulā-2",
-        "class": "akṣaravṛtta",
-        "type": "ardhasama",
-        "length": 8,
-        "p1": ".LGGLLL.",
-        "p2": "....LGL."
-    },
-
-    {
-        "family": "Anuṣṭup",
-        "name": "Anuṣṭup-Vipulā-3",
-        "class": "akṣaravṛtta",
-        "type": "ardhasama",
-        "length": 8,
-        "p1": ".GLGGLL.",
-        "p2": "....LGL."
-    },
-
-    {
-        "family": "Anuṣṭup",
-        "name": "Anuṣṭup-Vipulā-4",
-        "class": "akṣaravṛtta",
-        "type": "ardhasama",
-        "length": 8,
-        "p1": ".GLGGGG.",
-        "p2": "....LGL."
-    },
-    
-    {
-        "family": "Anuṣṭup",
         "name": "Vidyunmālā",
         "class": "varṇavṛtta",
         "type": "sama",
