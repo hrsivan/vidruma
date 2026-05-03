@@ -20,3 +20,4 @@ https://docs.google.com/document/d/1PbufaSD3cuFoq_OyB0lpUG773DG1SZTK1ilhr-PZvsc/
 11. Vasantatilakā - Siṃhonnatā (Kāśyapa), Uddharṣiṇī (Saitava), Madhumādhavī (Rāma)
 12. Narkuṭakam - Nardaṭakam, Markaṭakam
 13. Daṇḍaka-s have not been added.
+14. Vaitālīyam and Aupacchandasikam are types of mātrā-vṛtta-s. Some consider Aparavaktram and Puṣpitāgrā to belong to the former and latter categories respectively only.

@@ -929,5 +929,115 @@
         "length": 26,
         "p1": "GGGLLLLLLLLLLLLLLLLLLLLGGG",
         "yati": [8, 14, 20]
+    },
+
+    {   
+        "name": "Upacitram",
+        "class": "varṇavṛtta",
+        "type": "ardhasama",
+        "length": [11, 11],
+        "p1": "LLGLLGLLGLG",
+        "p2": "GLLGLLGLLGG"
+    },
+
+    {   
+        "name": "Drutamadhyā",
+        "class": "varṇavṛtta",
+        "type": "ardhasama",
+        "length": [11, 12],
+        "p1": "GLLGLLGLLGG",
+        "p2": "LLLLGLLGLLGG"
+    },
+
+    {   
+        "name": "Vegavatī",
+        "class": "varṇavṛtta",
+        "type": "ardhasama",
+        "length": [10, 11],
+        "p1": "LLGLLGLLGG",
+        "p2": "GLLGLLGLLGG"
+    },
+
+    {   
+        "name": "Bhadravirāṭ",
+        "class": "varṇavṛtta",
+        "type": "ardhasama",
+        "length": [10, 11],
+        "p1": "GGLLGLGLGG",
+        "p2": "GGGLLGLGLGG"
+    },
+
+
+    {   
+        "name": "Ketumatī",
+        "class": "varṇavṛtta",
+        "type": "ardhasama",
+        "length": [10, 11],
+        "p1": "LLGLGLLLGG",
+        "p2": "GLLGLGLLLGG"
+    },
+
+    {   
+        "name": "Ākhyānakī",
+        "class": "varṇavṛtta",
+        "type": "ardhasama",
+        "length": [11, 11],
+        "p1": "GGLGGLLGLGG",
+        "p2": "LGLGGLLGLGG"
+    },
+
+    {   
+        "name": "Viparītākhyānakī",
+        "class": "varṇavṛtta",
+        "type": "ardhasama",
+        "length": [11, 11],
+        "p1": "LGLGGLLGLGG",
+        "p2": "GGLGGLLGLGG"
+    },
+
+    {   
+        "name": "Hariṇaplutā",
+        "class": "varṇavṛtta",
+        "type": "ardhasama",
+        "length": [11, 12],
+        "p1": "LLGLLGLLGLG",
+        "p2": "LLLGLLGLLGLG"
+    },
+
+    {   
+        "name": "Aparavaktram",
+        "class": "varṇavṛtta",
+        "type": "ardhasama",
+        "length": [11, 12],
+        "p1": "LLLLLLGLGLG",
+        "p2": "LLLLGLLGLGLG"
+    },
+
+    {   
+        "name": "Puṣpitāgrā",
+        "class": "varṇavṛtta",
+        "type": "ardhasama",
+        "length": [12, 13],
+        "p1": "LLLLLLGLGLGG",
+        "p2": "LLLLGLLGLGLGG"
+    },
+
+    {   
+        "name": "Yavamatī",
+        "class": "varṇavṛtta",
+        "type": "ardhasama",
+        "length": [12, 13],
+        "p1": "GLGLGLGLGLGL",
+        "p2": "LGLGLGLGLGLGG"
+    },
+
+    {   
+        "name": "",
+        "class": "varṇavṛtta",
+        "type": "ardhasama",
+        "length": [],
+        "p1": "",
+        "p2": ""
     }
+
 ]
