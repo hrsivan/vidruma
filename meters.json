@@ -618,20 +618,119 @@
 
     {
         "family": "Atiśakvarī",
-        "name": "",
+        "name": "Śaśikalā",
         "class": "varṇavṛtta",
         "type": "sama",
-        "length": 16,
-        "p1": ""
+        "length": 15,
+        "p1": "LLLLLLLLLLLLLLG",
+        "yati": [6]
     },
 
     {
         "family": "Atiśakvarī",
+        "name": "Srak",
+        "class": "varṇavṛtta",
+        "type": "sama",
+        "length": 15,
+        "p1": "LLLLLLLLLLLLLLG",
+        "yati": [5]
+    },
+
+    {
+        "family": "Atiśakvarī",
+        "name": "Maṇiguṇanikaraḥ",
+        "class": "varṇavṛtta",
+        "type": "sama",
+        "length": 15,
+        "p1": "LLLLLLLLLLLLLLG",
+        "yati": [7]
+    },
+
+    {
+        "family": "Atiśakvarī",
+        "name": "Kāmakrīḍā",
+        "class": "varṇavṛtta",
+        "type": "sama",
+        "length": 15,
+        "p1": "GGGGGGGGGGGGGGG"
+    },
+
+    {
+        "family": "Atiśakvarī",
+        "name": "Mālinī",
+        "class": "varṇavṛtta",
+        "type": "sama",
+        "length": 15,
+        "p1": "LLLLLLGGGLGGLGG",
+        "yati": [7]
+    },
+
+    {
+        "family": "Atiśakvarī",
+        "name": "Prabhadrakam",
+        "class": "varṇavṛtta",
+        "type": "sama",
+        "length": 15,
+        "p1": "LLLLGLGLLLGLGLG",
+        "yati": [6]
+    },
+
+    {
+        "family": "Atiśakvarī",
+        "name": "Elā",
+        "class": "varṇavṛtta",
+        "type": "sama",
+        "length": 15,
+        "p1": "LLGLGLLLLLLLLGG",
+        "yati": [4]
+    },
+
+    {
+        "family": "Atiśakvarī",
+        "name": "Candralekhā",
+        "class": "varṇavṛtta",
+        "type": "sama",
+        "length": 15,
+        "p1": "GGGGLGGGGLGGLGG",
+        "yati": [6]
+    },
+
+    {
+        "family": "Aṣṭiḥ",
+        "name": "Ṛṣabhagajavilasitam",
+        "class": "varṇavṛtta",
+        "type": "sama",
+        "length": 16,
+        "p1": "GLLGLGLLLLLLLLLG",
+        "yati": [6]
+    },
+
+    {
+        "family": "Aṣṭiḥ",
+        "name": "Vāṇinī",
+        "class": "varṇavṛtta",
+        "type": "sama",
+        "length": 16,
+        "p1": "LLLLGLGLLLGLGLGG"
+    },
+
+    {
+        "family": "Aṣṭiḥ",
+        "name": "Pañcacāmaram",
+        "class": "varṇavṛtta",
+        "type": "sama",
+        "length": 16,
+        "p1": "LGLGLGLGLGLGLGLG"
+    },
+
+    {
+        "family": "Aṣṭiḥ",
         "name": "",
         "class": "varṇavṛtta",
         "type": "sama",
         "length": 16,
-        "p1": ""
+        "p1": "",
+        "yati": []
     }
 
 ]
