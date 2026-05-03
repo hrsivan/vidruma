@@ -721,16 +721,5 @@
         "type": "sama",
         "length": 16,
         "p1": "LGLGLGLGLGLGLGLG"
-    },
-
-    {
-        "family": "Aṣṭiḥ",
-        "name": "",
-        "class": "varṇavṛtta",
-        "type": "sama",
-        "length": 16,
-        "p1": "",
-        "yati": []
     }
-
 ]
