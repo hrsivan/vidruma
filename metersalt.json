@@ -1,0 +1,98 @@
+[
+    {
+        "name": "śloka",
+        "class": "anuṣṭup",
+        "length": 8,
+        "p13": "....LGG.",
+        "p24": "....LGL."
+    },
+    {
+        "name": "vidyunmālā",
+        "type": "varṇa",
+        "length": 8,
+        "class": "sama",
+        "p": "GGGGGGGG",
+        "yati": [4]
+    },
+    {
+        "name": "māṇavakam",
+        "type": "varṇa",
+        "length": 8,
+        "class": "sama",
+        "p": "GLLGGLLG",
+        "yati": [4]
+    },
+    {
+        "name": "haṁsarutam",
+        "type": "varṇa",
+        "length": 8,
+        "class": "sama",
+        "p": "GGGLLLGG",
+        "yati": []
+    },
+    {
+        "name": "samānikā",
+        "type": "varṇa",
+        "length": 8,
+        "class": "sama",
+        "p": "GLGLGLGL",
+        "yati": []
+    },
+    {
+        "name": "pramāṇikā",
+        "type": "varṇa",
+        "length": 8,
+        "class": "sama",
+        "p": "LGLGLGLG",
+        "yati": []
+    },
+    {
+        "family": "Anuṣṭup",
+        "name": "Anuṣṭup-Pathyā",
+        "class": "akṣaravṛtta",
+        "type": "ardhasama",
+        "length": 8, 
+        "p1": "....LGG.",
+        "p2": "....LGL."
+    },
+
+    {
+        "family": "Anuṣṭup",
+        "name": "Anuṣṭup-Vipulā-1",
+        "class": "akṣaravṛtta",
+        "type": "ardhasama",
+        "length": 8,
+        "p1": ".GLGLLL.",
+        "p2": "....LGL."
+    },
+
+    {
+        "family": "Anuṣṭup",
+        "name": "Anuṣṭup-Vipulā-2",
+        "class": "akṣaravṛtta",
+        "type": "ardhasama",
+        "length": 8,
+        "p1": ".LGGLLL.",
+        "p2": "....LGL."
+    },
+
+    {
+        "family": "Anuṣṭup",
+        "name": "Anuṣṭup-Vipulā-3",
+        "class": "akṣaravṛtta",
+        "type": "ardhasama",
+        "length": 8,
+        "p1": ".GLGGLL.",
+        "p2": "....LGL."
+    },
+
+    {
+        "family": "Anuṣṭup",
+        "name": "Anuṣṭup-Vipulā-4",
+        "class": "akṣaravṛtta",
+        "type": "ardhasama",
+        "length": 8,
+        "p1": ".GLGGGG.",
+        "p2": "....LGL."
+    }
+]

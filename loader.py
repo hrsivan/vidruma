@@ -10,11 +10,13 @@ def _validate(entry):   # this will change depending on class!!
         
     valid_chars = set("GL.")
 
-    for pattern in ["p1", "p2"]:
-        if len(entry[pattern]) != entry["length"]:
-            raise ValueError(f"{entry['name']}: {pattern} length mismatch")
-        if not all(ch in valid_chars for ch in entry[pattern]):
-            raise ValueError(f"{entry['name']}: {pattern} contains invalid characters")
+    if entry["class"] == "varṇavṛtta":
+        if entry["type"] == "sama":    
+                if len(entry["p1"]) != entry["length"]:
+                    raise ValueError(f"{entry["name"]}: {entry["p1"]} length mismatch")
+                if not all(ch in valid_chars for ch in entry["p1"]):
+                    raise ValueError(f"{entry['name']}: {entry["p1"]} contains invalid characters")
+            
         
 def _to_regex(pattern):
     regex_str = ""
@@ -44,10 +46,10 @@ def load_meter_dictionary(filepath):
 
         meter = dict(entry)
 
-        if meter["class"] == "akṣaravṛtta":
-            if meter["type"] == "ardhasama":
-                p_prime = (meter["p1"] + meter["p2"]) * 2
-            else: # add other types, sama, viṣama etc
+        if meter["class"] == "varṇavṛtta":
+            if meter["type"] == "sama":
+                p_prime = meter["p1"] * 4
+            else: # add other types, viṣama etc
                 pass
         # add mātravṛtta-s
 
