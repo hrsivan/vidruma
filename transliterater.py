@@ -38,6 +38,8 @@ PUNCT_NUMS = {
 }
 
 def _devanagari_slp1(text):
+    text = unicodedata.normalize('NFC', text)
+    
     chars = [ch for ch in text]
     
     n = len(chars)

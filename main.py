@@ -14,8 +14,9 @@ SAMPLE_VERSES = {
     "5": ("Mādalekhā (SLP1)", "raMge bAhuvirugRAd daMtIMdrAnmadaleKA lagnABUnpuraSatrO kastUrIrasacarcA"),
     "6": ("Anuṣṭup (IAST)", "vāgarthāviva sampraktau vāgartha pratipattaye jagataḥpitarau vande pārvatiparameśvarau "),
     "7": ("Anuṣṭup (IAST)", "vāgarthāviva sampratau vāgartha pratipattaye jagataḥpitarau vande pārvatiparameśvarau "),
-    "8": ("Mandākrāntā (DN) Hindi", "बैठी खिन्ना यक दिवस वे गेह में थीं अकेली। आँसू आके दृग-युगल में थे धरा को भिगोते॥ आई धीरे इस सदन में पुष्प-सद्गन्ध को ले। प्रातःवाली सुपवन इसी काल वातायनों से॥ "),
-    "9": ("Mattebhavikrīḍitam (IAST) Telugu", "ala vaikuṃṭha puraṃbulo nagarilo nā mūla saudhaṃbu dā pala maṃdāra vanāṃta rāmṛta saraḥ prāṃteṃdu kāṃtopalotpala paryaṃka ramāvinodi yagu nāpanna prasannuṃḍu vi hvala nāgeṃdramu pāhi pāhi yanam̐ guyyāliṃci saṃraṃbhi yai")
+    "8": ("Mandākrāntā (DN) Hindi", "कोई पत्ता नवल तरु का पीत जो हो रहा हो। तो प्यारे के दृग युगल के सामने ला उसे ही। धीरे धीरे सँभल रखना औ उन्हें यों बताना। पीला होना प्रबल दुख से प्रोषिता सा हमारा ॥"),
+    "9": ("Drutavilambita (DN) Hindi", "दिवस का अवसान समीप था। गगन था कुछ लोहित हो चला। तरु शिखा पर थी अब राजती। कमलिनी कुल वल्लभ की प्रभारी ॥"),
+    "10": ("Mattebhavikrīḍitam (IAST) Telugu", "ala vaikuṃṭha puraṃbulo nagarilo nā mūla saudhaṃbu dā pala maṃdāra vanāṃta rāmṛta saraḥ prāṃteṃdu kāṃtopalotpala paryaṃka ramāvinodi yagu nāpanna prasannuṃḍu vi hvala nāgeṃdramu pāhi pāhi yanam̐ guyyāliṃci saṃraṃbhi yai")
 }
 
 def run(raw_input):
@@ -30,7 +31,7 @@ def print_menu():
     print("           VIDRUMA — Sanskrit Metre Identifier")
     print("=" * 60)
     print("\nOptions:")
-    print("  [1-9]  Run a sample verse")
+    print("  [1-10]  Run a sample verse")
     print("  [i]    Enter your own verse")
     print("  [q]    Quit")
     print()
@@ -59,7 +60,7 @@ def main():
                 print("Empty input. Please try again.\n")
 
         else:
-            print("Invalid choice. Please enter 1-5, i, or q.\n")
+            print("Invalid choice. Please enter 1-10, i, or q.\n")
 
 if __name__ == "__main__":
     main()

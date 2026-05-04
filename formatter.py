@@ -128,7 +128,7 @@ def _format_verse(result, syllables_weights):
     return "\n".join(lines)
 
 
-def format_match_output(weight_string, results, syllables_weights, gap=5):
+def format_match_output(weight_string, results, syllables_weights, gap=4):
     top = results[0]
     output = [f"Weight string: {weight_string}\n"]
 
