@@ -835,6 +835,16 @@
 
     {
         "family": "Kṛtiḥ",
+        "name": "Mattebhavikrīḍitam",
+        "class": "varṇavṛtta",
+        "type": "sama",
+        "length": 20,
+        "p1": "LLGGLLGLGLLLGGGLGGLG",
+        "yati": []
+    },
+
+    {
+        "family": "Kṛtiḥ",
         "name": "Suvadanā",
         "class": "varṇavṛtta",
         "type": "sama",
